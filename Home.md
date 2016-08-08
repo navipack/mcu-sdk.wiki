@@ -1,2 +1,2 @@
 # Welcome to the mcu-sdk wiki!
-![test](icon.jpg)
+![test](http://www.imscv.com/images/cn_logo.png)
