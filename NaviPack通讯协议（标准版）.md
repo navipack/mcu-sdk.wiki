@@ -399,7 +399,8 @@
 ##**5.3.	注意事项**
 　　注意，为了保持按字节读取的一致性，在编程时要用#pragma pack(1)和#pragma pack()包围结构体，例如：  
 ```c
-#pragma pack(push, 1)
+#pragma pack(1)
+//#pragma pack(push, 1)
 
 typedef struct
 {
@@ -407,7 +408,8 @@ typedef struct
 	s32 angularVelocity;
 }NaviPack_CtrlType;
 
-#pragma pack(pop)
+#pragma pack()
+//#pragma pack(pop)
 ```
 
 #**6.	工作流程**
