@@ -2,4 +2,4 @@
 [NaviPack通讯协议（标准版）](NaviPack%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE%EF%BC%88%E6%A0%87%E5%87%86%E7%89%88%EF%BC%89)
 
 ## 工具
-[LidarDebugTool](http://7xlh5y.dl1.z0.glb.clouddn.com/LidarDebugTool.exe) 用于调试 MCU 通讯的上位机程序
+[NavipackCommDebugTool](http://7xlh5y.dl1.z0.glb.clouddn.com/NavipackCommDebugTool.exe) 用于调试 MCU 通讯的上位机程序
