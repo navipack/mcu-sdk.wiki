@@ -398,9 +398,18 @@
 <br>
 ##**5.3.	注意事项**
 　　注意，为了保持按字节读取的一致性，在编程时要用#pragma pack(1)和#pragma pack()包围结构体，例如：  
-![](http://yqall02.baidupcs.com/file/18743c4780a17a9d2d2491b5216e5a74?bkt=p3-140018743c4780a17a9d2d2491b5216e5a749ed0fe5c0000000017c4&fid=3290642992-250528-501762524622210&time=1470809822&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-S32V4rB82CayVtTEaUm2BckNsVI%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=140018743c4780a17a9d2d2491b5216e5a749ed0fe5c0000000017c4&sl=77660238&expires=8h&rt=pr&r=559135822&mlogid=5162610403350649870&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808195335.png&fn=QQ%E6%88%AA%E5%9B%BE20160808195335.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5162610403350649870&dp-callid=0.1.1)  
-<br>
-<br>
+```c
+#pragma pack(push, 1)
+
+typedef struct
+{
+	s32 lineVelocity;
+	s32 angularVelocity;
+}NaviPack_CtrlType;
+
+#pragma pack(pop)
+```
+
 #**6.	工作流程**
 　　设备启动后，底盘控制器，需要按照固定的周期（10~50ms）不停地上报自己的工作状态和各种传感器参数(状态寄存器的传感器部分)，并等待算法控制器的运动控制命令（控制寄存器的TargetLineVelocity，TargetAngleVelocity）。当底盘控制器收到运动控制命令后，开始控制电机，实现两个Velocity的控制。  
 　　同时，算法控制器，等待人机接口的命令，并根据需要，发送地图，路径规划点，激光雷达的数据到人机接口板。
