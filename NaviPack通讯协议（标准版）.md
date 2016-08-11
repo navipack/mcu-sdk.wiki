@@ -397,10 +397,9 @@
 </table>
 <br>
 ##**5.3.	注意事项**
-　　注意，为了保持按字节读取的一致性，在编程时要用#pragma pack(1)和#pragma pack()包围结构体，例如：  
+　　注意，为了保持按字节读取的一致性，在定义结构体时要令其以一字节对齐，例如：  
 ```c
 #pragma pack(push, 1)
-//#pragma pack(1)
 
 typedef struct
 {
@@ -409,7 +408,6 @@ typedef struct
 }NaviPack_CtrlType;
 
 #pragma pack(pop)
-//#pragma pack()
 ```
 
 #**6.	工作流程**
