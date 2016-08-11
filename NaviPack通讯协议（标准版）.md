@@ -414,4 +414,4 @@ typedef struct
 　　设备启动后，底盘控制器，需要按照固定的周期（10~50ms）不停地上报自己的工作状态和各种传感器参数(状态寄存器的传感器部分)，并等待算法控制器的运动控制命令（控制寄存器的TargetLineVelocity，TargetAngleVelocity）。当底盘控制器收到运动控制命令后，开始控制电机，实现两个Velocity的控制。  
 　　同时，算法控制器，等待人机接口的命令，并根据需要，发送地图，路径规划点，激光雷达的数据到人机接口板。
 整体流程如下图所示：
-![](http://yqall02.baidupcs.com/file/594a14a30301e9ae5113e57ff542f4d0?bkt=p3-1400594a14a30301e9ae5113e57ff542f4d0d0751255000000007450&fid=3290642992-250528-1057425644111711&time=1470809782&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-vD%2F8AdwsEBB3Lt7OM8kbVHAku8A%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400594a14a30301e9ae5113e57ff542f4d0d0751255000000007450&sl=74776654&expires=8h&rt=pr&r=718160942&mlogid=5162599618398847556&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808155635.png&fn=QQ%E6%88%AA%E5%9B%BE20160808155635.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5162599618398847556&dp-callid=0.1.1)
+![](http://obq6hohmw.bkt.clouddn.com/2.png)
