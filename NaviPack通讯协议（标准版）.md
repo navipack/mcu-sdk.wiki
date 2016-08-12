@@ -186,148 +186,113 @@
 <br>
 　　底盘参数寄存器组，表示当前底盘的传感器的物理参数。这些参数被用于设备对底盘的传感器数据进行处理。
 <table>
-  <tr>
-  <th>变量名</th>	
-  <th>寄存器</th>	
-  <th>说明</th>	
-  <th>类型</th>
-  </tr>
-  <tr>
-  <th>Ultrasound0Pos</th>	
-  <th>超声波传感器0的安装角度</th>	
-  <th rowspan="28">角度单位是度。安装角度是指以正前方为0度，顺时针旋转的角度值。可视角度是指水平方向的角度。传感器不存在时，设置为-1。</th>	
-  <th>S16</th>
-  </tr>
-  <tr>
-  <th>Ultrasound0Perspective</th>
-  <th>超声波传感器0的可视角度</th>
-  <th>S16</th>
-  </tr>
-<tr>
-<th>Ultrasound1Pos</th>	
-<th>超声波传感器1的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>Ultrasound1Perspective</th>
-<th>超声波传感器1的可视角度</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>…</th>
-<th>…</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>Ultrasound7Angle</th>
-<th>超声波传感器7的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>Ultrasound7Perspective</th>
-<th>超声波传感器7的可视角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>DropSensor0Pos</th>	
-<th>防跌落传感器0的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>DropSensor0Perspective</th>
-<th>防跌落传感器0的可视角度</th>
-<th>S16</th>
-<tr>
-<th>DropSensor1Pos</th>	
-<th>防跌落传感器1的安装角度</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>DropSensor1Perspective</th>	
-<th>防跌落传感器1的可视角度</th>		
-<th>S16</th>
-<tr>
-<th>…</th>
-<th>…</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>DropSensor15Angle</th>
-<th>防跌落传感器5的安装角度</th>
-<th>S16</th>
-<tr>
-<th>DropSensor15Perspective</th>
-<th>防跌落传感器5的可视角度</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor0Pos</th>
-<th>红外传感器0的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor0Perspective</th>	
-<th>红外传感器0的可视角度</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor2Pos</th>	
-<th>红外传感器2的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor2Perspective</th>
-<th>红外传感器2的可视角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>…</th>
-<th>…</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor15Angle</th>
-<th>红外传感器15的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>IRSensor15Perspective</th>
-<th>红外传感器15的可视角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor0Pos</th>
-<th>碰撞传感器0的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor0Perspective</th>
-<th>碰撞传感器0的可视角度</th>		
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor2Pos</th>
-<th>碰撞传感器2的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor2Perspective</th>
-<th>碰撞传感器2的可视角度</th>
-<th>S16</th>
-<tr>
-<th>…</th>	
-<th>…</th>	
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor15Angle</th>
-<th>碰撞传感器15的安装角度</th>
-<th>S16</th>
-</tr>
-<tr>
-<th>CollisionSensor15Perspective</th>	<th>碰撞传感器15的可视角度</th>		
-<th>S16</th>
-</tr>
+    <tr>
+        <th>变量名</th>
+        <th>寄存器</th>
+        <th>说明</th>
+        <th>类型</th>
+    </tr>
+    <tr>
+        <td>Ultrasound0Pos</td>
+        <td>超声波传感器0的安装角度</td>
+        <td rowspan="20">角度单位是度。安装角度是指以正前方为0度，顺时针旋转的角度值。可视角度是指水平方向的角度。传感器不存在时，设置为-1。</td>	
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>Ultrasound0Perspective</td>
+        <td>超声波传感器0的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>…</td>
+        <td>…</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>Ultrasound7Angle</td>
+        <td>超声波传感器7的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>Ultrasound7Perspective</td>
+        <td>超声波传感器7的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>DropSensor0Pos</td>	
+        <td>防跌落传感器0的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>DropSensor0Perspective</td>
+        <td>防跌落传感器0的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>…</td>
+        <td>…</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>DropSensor15Angle</td>
+        <td>防跌落传感器5的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>DropSensor15Perspective</td>
+        <td>防跌落传感器5的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>IRSensor0Pos</td>
+        <td>红外传感器0的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>IRSensor0Perspective</td>
+        <td>红外传感器0的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>…</td>
+        <td>…</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>IRSensor15Angle</td>
+        <td>红外传感器15的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>IRSensor15Perspective</td>
+        <td>红外传感器15的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>CollisionSensor0Pos</td>
+        <td>碰撞传感器0的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>CollisionSensor0Perspective</td>
+        <td>碰撞传感器0的可视角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>…</td>	
+        <td>…</td>	
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>CollisionSensor15Angle</td>
+        <td>碰撞传感器15的安装角度</td>
+        <td>S16</td>
+    </tr>
+    <tr>
+        <td>CollisionSensor15Perspective</td>
+        <td>碰撞传感器15的可视角度</td>
+        <td>S16</td>
+    </tr>
 </table>
 <br>
 ##**5.3.	注意事项**
